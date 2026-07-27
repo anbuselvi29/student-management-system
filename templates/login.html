@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Login</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body class="login-body" style="margin:0;">
+
+    <div class="login-container">
+
+        <div class="login-logo">
+            <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+        <h2>Student Management System</h2>
+
+        {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        {% for message in messages %}
+        <p class="error">{{ message }}</p>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+
+        <form method="POST">
+
+            <input type="text"
+                name="username"
+                placeholder="Enter Username"
+                required>
+
+            <input type="password"
+                name="password"
+                placeholder="Enter Password"
+                required>
+
+            <button type="submit">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Login
+            </button>
+
+        </form>
+
+        <div class="login-footer">
+            © 2026 Student Management System
+        </div>
+
+    </div>
+
+</body>
+
+</html>

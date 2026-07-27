@@ -1,0 +1,546 @@
+/* ==========================================
+   STUDENT MANAGEMENT SYSTEM
+   PROFESSIONAL CSS - PART 1
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#eef2ff;
+    color:#333;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:30px;
+    font-weight:bold;
+}
+
+header div{
+    display:flex;
+    gap:10px;
+}
+
+header button{
+    background:#fff;
+    color:#4f46e5;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+header button:hover{
+    background:#f3f4f6;
+    transform:scale(1.05);
+}
+
+/* ================= SECTION ================= */
+
+section{
+    width:95%;
+    margin:25px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+h2{
+    color:#4f46e5;
+    margin:25px 0 15px;
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.card{
+    width:250px;
+    padding:25px;
+    color:#fff;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.card:nth-child(1){
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+.card:nth-child(2){
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+.card:nth-child(3){
+    background:linear-gradient(135deg,#ec4899,#f97316);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:38px;
+    font-weight:bold;
+}
+/* ================= FORM ================= */
+
+form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:13px 15px;
+
+    border:2px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+    background:#fff;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    border-color:#4f46e5;
+
+    box-shadow:0 0 8px rgba(79,70,229,.3);
+
+}
+
+textarea{
+
+    min-height:100px;
+
+    resize:none;
+
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+
+    color:#fff;
+
+    border:none;
+
+    padding:13px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 15px rgba(0,0,0,.2);
+
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#6b7280;
+
+    color:#fff;
+
+    padding:13px 20px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:#374151;
+
+}
+
+/* ================= SEARCH ================= */
+
+.search-box{
+
+    display:flex;
+
+    gap:12px;
+
+    margin:20px 0;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+}
+
+.search-box button{
+
+    width:160px;
+
+}
+
+/* ================= PHOTO ================= */
+
+img{
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #4f46e5;
+
+}
+
+/* ================= LINKS ================= */
+
+a{
+
+    text-decoration:none;
+
+}
+/* ================= TABLE ================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:25px;
+
+    background:white;
+
+}
+
+th{
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+
+    color:white;
+
+    padding:15px;
+
+    text-align:center;
+
+    font-size:16px;
+
+}
+
+td{
+
+    padding:12px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+    vertical-align:middle;
+
+}
+
+tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+tr:hover{
+
+    background:#e0e7ff;
+
+    transition:.3s;
+
+}
+
+/* ================= LOGIN PAGE ================= */
+
+.login-body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#06b6d4);
+
+}
+
+.login-container{
+
+    width:400px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.login-logo{
+
+    font-size:65px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.login-container h2{
+
+    color:white;
+
+    margin-bottom:25px;
+
+}
+
+.login-container input{
+
+    margin-bottom:15px;
+
+}
+
+.login-container button{
+
+    width:100%;
+
+}
+
+.login-footer{
+
+    color:white;
+
+    margin-top:20px;
+
+    font-size:14px;
+
+}
+
+.error{
+
+    background:#ffdddd;
+
+    color:#d8000c;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    margin-bottom:15px;
+
+}
+
+/* ================= DARK MODE ================= */
+
+.dark{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.dark section{
+
+    background:#1f2937;
+
+}
+
+.dark table{
+
+    background:#374151;
+
+    color:white;
+
+}
+
+.dark td{
+
+    border-color:#555;
+
+}
+
+.dark input,
+.dark select,
+.dark textarea{
+
+    background:#374151;
+
+    color:white;
+
+    border:1px solid #666;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    text-align:center;
+
+}
+
+.dashboard{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:100%;
+
+}
+
+.search-box{
+
+    flex-direction:column;
+
+}
+
+.search-box button{
+
+    width:100%;
+
+}
+
+form{
+
+    grid-template-columns:1fr;
+
+}
+
+table{
+
+    font-size:12px;
+
+    display:block;
+
+    overflow-x:auto;
+
+    white-space:nowrap;
+
+}
+
+.login-container{
+
+    width:90%;
+
+}
+
+}
+
+/* ================= ANIMATION ================= */
+
+.card,
+button,
+.login-container{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}

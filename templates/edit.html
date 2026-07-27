@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Edit Student</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>
+
+<i class="fa-solid fa-user-pen"></i>
+
+Edit Student
+
+</h1>
+
+</header>
+
+<section>
+
+<form method="POST">
+
+<input
+type="text"
+name="name"
+value="{{ student.name }}"
+required>
+
+<input
+type="text"
+name="rollno"
+value="{{ student.rollno }}"
+required>
+
+<input
+type="text"
+name="department"
+value="{{ student.department }}"
+required>
+
+<input
+type="text"
+name="year"
+value="{{ student.year }}"
+required>
+
+<select
+name="gender"
+required>
+
+<option value="Male"
+{% if student.gender=="Male" %}selected{% endif %}>
+Male
+</option>
+
+<option value="Female"
+{% if student.gender=="Female" %}selected{% endif %}>
+Female
+</option>
+
+</select>
+
+<input
+type="text"
+name="phone"
+value="{{ student.phone }}"
+required>
+
+<input
+type="email"
+name="email"
+value="{{ student.email }}"
+required>
+
+<textarea
+name="address"
+required>{{ student.address }}</textarea>
+
+<input
+type="text"
+name="photo"
+value="{{ student.photo }}"
+placeholder="Photo URL">
+
+<input
+type="date"
+name="dob"
+value="{{ student.dob }}"
+required>
+
+<select
+name="blood_group"
+required>
+
+<option value="A+" {% if student.blood_group=="A+" %}selected{% endif %}>A+</option>
+<option value="A-" {% if student.blood_group=="A-" %}selected{% endif %}>A-</option>
+<option value="B+" {% if student.blood_group=="B+" %}selected{% endif %}>B+</option>
+<option value="B-" {% if student.blood_group=="B-" %}selected{% endif %}>B-</option>
+<option value="AB+" {% if student.blood_group=="AB+" %}selected{% endif %}>AB+</option>
+<option value="AB-" {% if student.blood_group=="AB-" %}selected{% endif %}>AB-</option>
+<option value="O+" {% if student.blood_group=="O+" %}selected{% endif %}>O+</option>
+<option value="O-" {% if student.blood_group=="O-" %}selected{% endif %}>O-</option>
+
+</select>
+
+<input
+type="text"
+name="parent_name"
+value="{{ student.parent_name }}"
+placeholder="Parent Name"
+required>
+
+<input
+type="text"
+name="parent_phone"
+value="{{ student.parent_phone }}"
+placeholder="Parent Phone"
+required>
+
+<button type="submit">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Update Student
+
+</button>
+
+<a href="/home" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back
+
+</a>
+
+</form>
+
+</section>
+
+</body>
+
+</html>
